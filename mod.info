@@ -1,0 +1,18 @@
+; Medic Range – Reasonable
+; Increases medic autoheal radius and revive zone size by a moderate amount.
+
+{mod
+	; name of your mod
+	{name "Medic Range – Reasonable"}
+
+	; description of your mod
+	{desc "Moderately increases medic autoheal radius (medic_zone2) and revive-zone radius (medic_zone). Balanced for normal gameplay."}
+
+	; oldest tested compatible version
+	{minGameVersion "1.050"}
+
+	; latest version tested
+	{maxGameVersion "1.060"}
+
+	; no dependencies required
+}
